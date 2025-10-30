@@ -1,0 +1,19 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Gradle
+.gradle/
+build/
+!src/**/build/
+
+# macOS
+.DS_Store
+
+# Certificate files (for plugin signing)
+*.jks
+*.p12
+
